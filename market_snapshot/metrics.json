@@ -1,0 +1,18 @@
+{
+  "listed_days": 14496112,
+  "securities": 5495,
+  "missing_bars": 0,
+  "filled_bars": 3,
+  "trading_days": 14072308,
+  "verified_open_bounds": 14062902,
+  "quarantined_prior_known": 2257,
+  "added_known": 4617314,
+  "inputs": {
+    "data/sh_sz_audit_panel.parquet": "a981be51f941290b2b60c5632dc14983d3bc0c9aa66a9cede3fb5b9e349f39e2",
+    "limit_evidence/private/open_bounds.parquet": "8f08d08a897e99a6c797a41f43105e21650c50bfa4f58af03f60fa33b326edb0",
+    "limit_evidence/gap_quotes.csv": "939077bd375b979d15aff4d095fe512161af01d4fc4b67274b8ae0d4f796b20e",
+    "limit_evidence/aliases.csv": "52f263e45d030c3cfac2ff5c5b15742d4d172a3b18fcf53ee88ea1a28b0a1875"
+  },
+  "output_sha256": "25a1bf03376a0ec5028e05a63628ebfe6b4b010918d5652e71d86e623f677e75",
+  "bytes": 541473071
+}

@@ -1,0 +1,18 @@
+{
+  "test_year": 2012,
+  "test_trading_dates": 242,
+  "delta_log_loss_logistic_minus_close_baseline": -0.003033411817535532,
+  "paired_95pct_ci": [
+    -0.005363697034706784,
+    -0.001570958238805496
+  ],
+  "block_dates": 20,
+  "resamples": 2000,
+  "seed": 20261210,
+  "event_label": "hits published boundary at next open, conditional on tradable verified rows",
+  "secondary_four_cell_delta_log_loss": -0.0010959068318908442,
+  "secondary_four_cell_95pct_ci": [
+    -0.002198043594307514,
+    -0.00043171438843371914
+  ]
+}

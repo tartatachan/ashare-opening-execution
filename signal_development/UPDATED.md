@@ -1,0 +1,3 @@
+Reapply the unchanged 2010–2012 factor and portfolio replay after the new bounds archive and three missing bars become available. Keep both the original and updated tables. The broader source changes investable universes, rejects previously conflicting bounds, and allows blocked benchmarks to be reconsidered. No window, sign, portfolio size, sample endpoint or cost parameter changed. The enhanced and older results are both retrospective development diagnostics.
+
+The metrics CSV additionally reports Bonferroni-adjusted percentile intervals across the three fixed signal directions (per-signal two-sided level 98⅓%). These supplements use the same date-block draws, and do not correct for trying new models or markets.

@@ -1,0 +1,17 @@
+{
+  "release": "RQAlpha monthly 2026-12",
+  "provider": "RiceQuant",
+  "retrieved_local_date": "2026-12-10",
+  "archive_url": "https://bundle.assets.ricequant.com/bundles_v4/rqbundle_202612.tar.bz2",
+  "provider_last_modified": "2026-11-30T20:56:54Z",
+  "archive_bytes": 1068165608,
+  "archive_sha256": "2138e5e259d213a35c94e5f3405eb2513c5ef54c11517c03ce835be0517d9999",
+  "h5_bytes": 1325555984,
+  "h5_sha256": "8389d4a8ebff18c2b33e648c3f5d989af4f336fcd44620b4607cb7e78a422b1c",
+  "moneytree_day_url": "https://money-tree.eyunzhu.com/daily_kline/date/20120910.csv",
+  "moneytree_day_sha256": "da824d046ba9bfd87a66749970591f967e62c267df161a7bbc35bf83e2148b2d",
+  "auxiliary_sha256": {
+    "suspended_days.h5": "9d5445b254a0e976b6ca8a3bc91776d43d3351536c44b9008d88d9651a94b647",
+    "share_transformation.json": "cefabbbc6708f3a8a1a2202b8a035aac5e3df4e979677bdac19ddd2e1ae6f1f2"
+  }
+}

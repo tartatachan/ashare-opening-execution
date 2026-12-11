@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic_50x252",
+  "synthetic": true,
+  "seed": 17031,
+  "file": "synthetic_50x252.csv.gz",
+  "sha256_uncompressed": "bdac04eaab22953e2ddbd3dca0047bc788a44a6a75f1e1a14756ed20b4c6ade2",
+  "securities": 50,
+  "sessions": 252,
+  "rows": 12600,
+  "first_date": "2000-01-03",
+  "last_date": "2000-12-29"
+}

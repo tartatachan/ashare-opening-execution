@@ -1,0 +1,4 @@
+signal,months,priced_both_levels,identified_differences,unresolved_differences,identified_months_with_limit,mean_strict_return,mean_relaxed_return,mean_identified_relaxed_minus_strict_bp,median_identified_bp,min_identified_bp,max_identified_bp,positive_identified,negative_identified,fee_observed_months,mean_floor_extra_yuan,floor_unfunded_months,lo95_bp,hi95_bp,three_signal_lo_bp,three_signal_hi_bp,resamples_with_no_pair
+reversal,34,6,34,0,3,-0.03260127548,-0.03260127548,3.109625703,0,0,94.12322291,3,0,34,528.4579236,8,0,8.780699283,0,11.20773375,0
+low_vol,34,3,31,3,0,-0.0418400545,-0.0418400545,0,0,0,0,0,0,32,524.3254531,11,0,0,0,0,0
+amihud,34,6,32,2,7,0.02850850484,0.03070099575,5.709907725,0,-3.554557919,135.1040129,5,2,34,528.7665835,6,0.230152617,14.51030409,-0.08346236707,17.13165882,0

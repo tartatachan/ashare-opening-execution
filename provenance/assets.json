@@ -1,0 +1,590 @@
+{
+  "format_version": 1,
+  "review_date": "2026-12-10",
+  "assets": [
+    {
+      "id": "hf-0000",
+      "provider": "ellendan",
+      "path": "snapshot/0000.parquet",
+      "bytes": 210843665,
+      "sha256": "f81689f8320229604eef251538b54d548c198c459ed4aebd7ad7db0165a85066",
+      "url": "https://huggingface.co/datasets/ellendan/a-share-prices/resolve/02f0387a96fc161d5eb8ccb5b0b9a262402d0310/main_data/train/0000.parquet"
+    },
+    {
+      "id": "hf-0001",
+      "provider": "ellendan",
+      "path": "snapshot/0001.parquet",
+      "bytes": 224761473,
+      "sha256": "8e428c1d88607e75636a831c2e72c01d80501e0efe90fe1e5b8bb5cbb6913aea",
+      "url": "https://huggingface.co/datasets/ellendan/a-share-prices/resolve/02f0387a96fc161d5eb8ccb5b0b9a262402d0310/main_data/train/0001.parquet"
+    },
+    {
+      "id": "hf-0002",
+      "provider": "ellendan",
+      "path": "snapshot/0002.parquet",
+      "bytes": 229952628,
+      "sha256": "dee34ffc8a0e460b703cb5399de350ac65368e334d84c00fef081507c15933ca",
+      "url": "https://huggingface.co/datasets/ellendan/a-share-prices/resolve/02f0387a96fc161d5eb8ccb5b0b9a262402d0310/main_data/train/0002.parquet"
+    },
+    {
+      "id": "hf-0003",
+      "provider": "ellendan",
+      "path": "snapshot/0003.parquet",
+      "bytes": 212350328,
+      "sha256": "44983db34d84dc71ff5075b349eac7d6056adbdc0b04be0e0a24bbfefe389a62",
+      "url": "https://huggingface.co/datasets/ellendan/a-share-prices/resolve/02f0387a96fc161d5eb8ccb5b0b9a262402d0310/main_data/train/0003.parquet"
+    },
+    {
+      "id": "hf-0004",
+      "provider": "ellendan",
+      "path": "snapshot/0004.parquet",
+      "bytes": 212352553,
+      "sha256": "93ee855f96622a62f831fd0c036f7a44ccfe0bd79a7451929f73b3f833017a15",
+      "url": "https://huggingface.co/datasets/ellendan/a-share-prices/resolve/02f0387a96fc161d5eb8ccb5b0b9a262402d0310/main_data/train/0004.parquet"
+    },
+    {
+      "id": "hf-0005",
+      "provider": "ellendan",
+      "path": "snapshot/0005.parquet",
+      "bytes": 228864854,
+      "sha256": "4716d1c197bbaa9cb0c5aa2b9f98e6f28b0c4d5e0e339aded3a35460f852b305",
+      "url": "https://huggingface.co/datasets/ellendan/a-share-prices/resolve/02f0387a96fc161d5eb8ccb5b0b9a262402d0310/main_data/train/0005.parquet"
+    },
+    {
+      "id": "hf-0006",
+      "provider": "ellendan",
+      "path": "snapshot/0006.parquet",
+      "bytes": 170432252,
+      "sha256": "dc9739ef4788ee1cb41f711592afae35152288bb4b5a078cd031d89e1ca7d4d6",
+      "url": "https://huggingface.co/datasets/ellendan/a-share-prices/resolve/02f0387a96fc161d5eb8ccb5b0b9a262402d0310/main_data/train/0006.parquet"
+    },
+    {
+      "id": "pit-duckdb",
+      "provider": "noblechang",
+      "path": "redteam/source/ashare_pit.duckdb",
+      "bytes": 1001402368,
+      "sha256": "95601e2f1f5b62595a80e735a52da3a64c7446ebe7f8c984e3394b96f90e4778",
+      "url": "https://github.com/noblechang/a-share-data/releases/download/FREE_DATA_v0/ashare_pit.duckdb"
+    },
+    {
+      "id": "rq-bundle",
+      "provider": "RiceQuant",
+      "path": "limit_evidence/private/rqbundle_202612.tar.bz2",
+      "bytes": 1068165608,
+      "sha256": "2138e5e259d213a35c94e5f3405eb2513c5ef54c11517c03ce835be0517d9999",
+      "url": "https://bundle.assets.ricequant.com/bundles_v4/rqbundle_202612.tar.bz2"
+    },
+    {
+      "id": "rq-stocks",
+      "provider": "RiceQuant",
+      "path": "limit_evidence/private/stocks.h5",
+      "bytes": 1325555984,
+      "sha256": "8389d4a8ebff18c2b33e648c3f5d989af4f336fcd44620b4607cb7e78a422b1c",
+      "restore": "Extract stocks.h5 from rq-bundle."
+    },
+    {
+      "id": "rq-suspended-days",
+      "provider": "RiceQuant",
+      "path": "limit_evidence/private/suspended_days.h5",
+      "bytes": 5829440,
+      "sha256": "9d5445b254a0e976b6ca8a3bc91776d43d3351536c44b9008d88d9651a94b647",
+      "restore": "Extract suspended_days.h5 from rq-bundle."
+    },
+    {
+      "id": "rq-share-transformation",
+      "provider": "RiceQuant",
+      "path": "limit_evidence/private/share_transformation.json",
+      "bytes": 4329,
+      "sha256": "cefabbbc6708f3a8a1a2202b8a035aac5e3df4e979677bdac19ddd2e1ae6f1f2",
+      "restore": "Extract share_transformation.json from rq-bundle."
+    },
+    {
+      "id": "moneytree-20120910",
+      "provider": "Money Tree",
+      "path": "limit_evidence/source/20120910.csv",
+      "bytes": 183297,
+      "sha256": "da824d046ba9bfd87a66749970591f967e62c267df161a7bbc35bf83e2148b2d",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20120910.csv"
+    },
+    {
+      "id": "bao-stock_basic",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/stock_basic.csv",
+      "bytes": 400967,
+      "sha256": "ac2a8d7807caeb750eb28abb52a88536436d92fca85da72300ea7795ef005e8f",
+      "restore": "query_stock_basic {}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-roster_2010-01-04",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/roster_2010-01-04.csv",
+      "bytes": 51391,
+      "sha256": "0bed20c8e4693d326c7eab9e83108358a4183a8ff072cbecaa26ab81a81c9337",
+      "restore": "query_all_stock {\"day\":\"2010-01-04\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-roster_2019-07-11",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/roster_2019-07-11.csv",
+      "bytes": 115028,
+      "sha256": "94a6352145b9ea54d39d85cb38efd0654d11f8697adabc2d5510f23e724928de",
+      "restore": "query_all_stock {\"day\":\"2019-07-11\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-roster_2019-07-12",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/roster_2019-07-12.csv",
+      "bytes": 115040,
+      "sha256": "da032ee3251339979f131c863c6005fedaf32d000f253195155ebd8589090ce7",
+      "restore": "query_all_stock {\"day\":\"2019-07-12\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-roster_2025-12-31",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/roster_2025-12-31.csv",
+      "bytes": 203955,
+      "sha256": "19ca692140f9bbb7d2f839d4120edb9d239707965df9de1d26846e435deff2e9",
+      "restore": "query_all_stock {\"day\":\"2025-12-31\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-market_daily_2010-01-04",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/market_daily_2010-01-04.csv",
+      "bytes": 246609,
+      "sha256": "a6ef7a2143d13eb333ddebfa266d8c9ba3a0b633c3ae2d4d579b27ff6dbba4bb",
+      "restore": "query_daily_history_k_AStock {\"date\":\"2010-01-04\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-market_daily_2025-12-31",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/market_daily_2025-12-31.csv",
+      "bytes": 760752,
+      "sha256": "c24529c8c3097aa0a52836b52a85f625efe8a839f6ea9996a9f00895cf2a83d5",
+      "restore": "query_daily_history_k_AStock {\"date\":\"2025-12-31\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-calendar",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/calendar.csv",
+      "bytes": 76001,
+      "sha256": "624990a0394cf66150e9f95688c626dd2cf0f27e6f9774c596a75e08fb69bbbb",
+      "restore": "query_trade_dates {\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-bars_sh.600000",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/bars_sh.600000.csv",
+      "bytes": 383155,
+      "sha256": "89e0c0c693447388d5ac6c7d06cd4159122b2b8329216715daf633248aa26884",
+      "restore": "query_history_k_data_plus {\"adjustflag\":\"3\",\"code\":\"sh.600000\",\"end_date\":\"2025-12-31\",\"fields\":\"date,code,open,high,low,close,preclose,volume,amount,adjustflag,tradestatus,pctChg,isST\",\"frequency\":\"d\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-action_sh.600000",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/action_sh.600000.csv",
+      "bytes": 848,
+      "sha256": "af14de867cfae6cd53cbdd141084a176030becc9d16b5144b4df7c917751c616",
+      "restore": "query_adjust_factor {\"code\":\"sh.600000\",\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-bars_sz.000001",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/bars_sz.000001.csv",
+      "bytes": 390219,
+      "sha256": "23a59b3961a45883aed74cecf4f54103023aa97fdd758a21a8e36f8d3cde6e10",
+      "restore": "query_history_k_data_plus {\"adjustflag\":\"3\",\"code\":\"sz.000001\",\"end_date\":\"2025-12-31\",\"fields\":\"date,code,open,high,low,close,preclose,volume,amount,adjustflag,tradestatus,pctChg,isST\",\"frequency\":\"d\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-action_sz.000001",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/action_sz.000001.csv",
+      "bytes": 1043,
+      "sha256": "e451d6126af3f35e6759cdcb4104556798c58edf5e0e45e2844de6ba795141ab",
+      "restore": "query_adjust_factor {\"code\":\"sz.000001\",\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-bars_sh.600087",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/bars_sh.600087.csv",
+      "bytes": 97443,
+      "sha256": "dd08d8b6f3986df47f17364413556c08a3054e77c06923a4ccf1ac3c2f73d8d0",
+      "restore": "query_history_k_data_plus {\"adjustflag\":\"3\",\"code\":\"sh.600087\",\"end_date\":\"2025-12-31\",\"fields\":\"date,code,open,high,low,close,preclose,volume,amount,adjustflag,tradestatus,pctChg,isST\",\"frequency\":\"d\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-action_sh.600087",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/action_sh.600087.csv",
+      "bytes": 119,
+      "sha256": "cd4784fcc5f1f4781a88edbec1fcf39848ce183868efa54c47f848e27064a180",
+      "restore": "query_adjust_factor {\"code\":\"sh.600087\",\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-bars_sh.600401",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/bars_sh.600401.csv",
+      "bytes": 206394,
+      "sha256": "57e4804451ea37a30423d837d63e8f9fd0c351b05c91e559a69e113c3c448854",
+      "restore": "query_history_k_data_plus {\"adjustflag\":\"3\",\"code\":\"sh.600401\",\"end_date\":\"2025-12-31\",\"fields\":\"date,code,open,high,low,close,preclose,volume,amount,adjustflag,tradestatus,pctChg,isST\",\"frequency\":\"d\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-action_sh.600401",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/action_sh.600401.csv",
+      "bytes": 311,
+      "sha256": "5d935787bca15905eaa1a70bc74848e98d85c44deead0d456fd9a2ebe9e8f128",
+      "restore": "query_adjust_factor {\"code\":\"sh.600401\",\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-bars_sz.000418",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/bars_sz.000418.csv",
+      "bytes": 223522,
+      "sha256": "92d444ca31e5978b37537208c0dcb44ca67e01aabbe348c31766c498069a4cb7",
+      "restore": "query_history_k_data_plus {\"adjustflag\":\"3\",\"code\":\"sz.000418\",\"end_date\":\"2025-12-31\",\"fields\":\"date,code,open,high,low,close,preclose,volume,amount,adjustflag,tradestatus,pctChg,isST\",\"frequency\":\"d\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-action_sz.000418",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/action_sz.000418.csv",
+      "bytes": 501,
+      "sha256": "4b80620a9e90bbf75dee1b34cf30cfb8c485282f96d8f23bf4b44c0c6ebeedda",
+      "restore": "query_adjust_factor {\"code\":\"sz.000418\",\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-bars_sz.300001",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/bars_sz.300001.csv",
+      "bytes": 384809,
+      "sha256": "96a85d13adc488eed88da5790acfbaf31dbca483ea2b6277572552374263ea3a",
+      "restore": "query_history_k_data_plus {\"adjustflag\":\"3\",\"code\":\"sz.300001\",\"end_date\":\"2025-12-31\",\"fields\":\"date,code,open,high,low,close,preclose,volume,amount,adjustflag,tradestatus,pctChg,isST\",\"frequency\":\"d\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-action_sz.300001",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/action_sz.300001.csv",
+      "bytes": 789,
+      "sha256": "497c5e54e924b155d9daf480304b7fd2ed8942d4ea793606f8fd782020a12ca6",
+      "restore": "query_adjust_factor {\"code\":\"sz.300001\",\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-bars_sh.688001",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/bars_sh.688001.csv",
+      "bytes": 154420,
+      "sha256": "13b5df59072ccc4b7e349ba60c00553187008522fa4f48f1957be231a8dbcf8d",
+      "restore": "query_history_k_data_plus {\"adjustflag\":\"3\",\"code\":\"sh.688001\",\"end_date\":\"2025-12-31\",\"fields\":\"date,code,open,high,low,close,preclose,volume,amount,adjustflag,tradestatus,pctChg,isST\",\"frequency\":\"d\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-action_sh.688001",
+      "provider": "BaoStock",
+      "path": "data_audit/raw/action_sh.688001.csv",
+      "bytes": 357,
+      "sha256": "7dcb86d214dd72d2231e2d8b13d37946771a054b5b72f979f46fa30eebd5684c",
+      "restore": "query_adjust_factor {\"code\":\"sh.688001\",\"end_date\":\"2025-12-31\",\"start_date\":\"2010-01-01\"}; historical API vintage 2026-12-09; UTF-8 CSV with LF"
+    },
+    {
+      "id": "bao-master",
+      "provider": "BaoStock",
+      "path": "snapshot/security_master.csv",
+      "bytes": 400967,
+      "sha256": "ac2a8d7807caeb750eb28abb52a88536436d92fca85da72300ea7795ef005e8f",
+      "restore": "Copy bao-stock_basic from the frozen BaoStock response."
+    },
+    {
+      "id": "bje-delisting",
+      "provider": "www.bse.cn",
+      "path": "data_audit/beijing/raw/delisting.pdf",
+      "bytes": 202189,
+      "sha256": "8c5adf88d17af8e9fdf1c4a99a07ddacacf7ae1ed8b778baa43678f4a3e9a95c",
+      "url": "https://www.bse.cn/disclosure/2025/2025-12-31/8690dbac1d5c42db98e9c7388e562129.pdf"
+    },
+    {
+      "id": "bje-vendor_day",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/vendor_day.csv",
+      "bytes": 447536,
+      "sha256": "cc8a124151f6611c0670419fa943a9f2fc79f2ac662c6be33835659b1d3a889d",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20260814.csv"
+    },
+    {
+      "id": "bje-vendor_prior",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/vendor_prior.csv",
+      "bytes": 437530,
+      "sha256": "ee59ed26be0930fa9303f4da5b625d58309124546a0a8a4a1d68bdb75496ccfb",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20251231.csv"
+    },
+    {
+      "id": "bje-vendor_master",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/vendor_master.csv",
+      "bytes": 1285562,
+      "sha256": "7f812a63c1302b0bde411c0406f712f03486dc05343fcee0226dd921a293116c",
+      "url": "https://money-tree.eyunzhu.com/stocks/stocks_list.csv"
+    },
+    {
+      "id": "bje-m20100104",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20100104.csv",
+      "bytes": 127419,
+      "sha256": "dd01d42aa9605e6d8f2a88c6819e774a0f487a9e33c2d8f7f93743690fad329d",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20100104.csv"
+    },
+    {
+      "id": "bje-m20211115",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20211115.csv",
+      "bytes": 370456,
+      "sha256": "0a60c12d9791d4d9eb72ad467ab0720915e58d85dfc894c1743d468401056aad",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20211115.csv"
+    },
+    {
+      "id": "bje-m20250430",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20250430.csv",
+      "bytes": 424590,
+      "sha256": "544dc9dec61c9de9a9839cfda2f7cd8c21d27bb2b00bb9a7db017d9d4582839b",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20250430.csv"
+    },
+    {
+      "id": "bje-m20250506",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20250506.csv",
+      "bytes": 425432,
+      "sha256": "09c60551dca48590011f9bb47f6251a5bb61cb448ad0f3448bcbd8014830c7be",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20250506.csv"
+    },
+    {
+      "id": "bje-m20250930",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20250930.csv",
+      "bytes": 433966,
+      "sha256": "9082b42fdb456c5d0716652f66994d4d38b32ee919ffc8d4c13d5523ab753c33",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20250930.csv"
+    },
+    {
+      "id": "bje-m20251009",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20251009.csv",
+      "bytes": 434493,
+      "sha256": "8f75f7b8b35664c3c8e313abad67b3ccfa61f3a33c4c59491386eb48298ff147",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20251009.csv"
+    },
+    {
+      "id": "bje-m20251211",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20251211.csv",
+      "bytes": 439682,
+      "sha256": "a028fc2e9f5d3523ec11b0194d5671a0fc38e580c0b010c6345ac9701b26d82c",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20251211.csv"
+    },
+    {
+      "id": "bje-m20260105",
+      "provider": "money-tree.eyunzhu.com",
+      "path": "data_audit/beijing/raw/m20260105.csv",
+      "bytes": 436123,
+      "sha256": "14ec204846a78ad9531d6924182febd38b8274401eff692fa69ec8293a1073e1",
+      "url": "https://money-tree.eyunzhu.com/daily_kline/date/20260105.csv"
+    },
+    {
+      "id": "bje-rule_pdf",
+      "provider": "www.bse.cn",
+      "path": "data_audit/beijing/raw/rule_pdf.pdf",
+      "bytes": 4496159,
+      "sha256": "ee5a6d19b316e3af5d151dc0a11b20262e766c187ebc3efa3d76d5e59252b4af",
+      "url": "https://www.bse.cn/uploads/6/file/public/202509/20250916143055_4sxt0kkec4.pdf"
+    },
+    {
+      "id": "bje-exit_rule",
+      "provider": "www.bse.cn",
+      "path": "data_audit/beijing/raw/exit_rule.pdf",
+      "bytes": 224732,
+      "sha256": "0b38342f163e65bf0d35481db3e9ac62dafaf4cba1f878b6386507ba7cefa4ae",
+      "url": "https://www.bse.cn/disclosure/2025/2025-12-03/042baf7419ce41de97c4eea63206174b.pdf"
+    },
+    {
+      "id": "identity-bse",
+      "provider": "www.bseinfo.net",
+      "path": "venue_identity/sources/bse.html",
+      "bytes": 460275,
+      "sha256": "86d620445f2a7a4137e910c102fea55e389b52033a5650cd26c9272a30b43457",
+      "url": "https://www.bseinfo.net/service/code_mapping.html"
+    },
+    {
+      "id": "identity-exit_cloud",
+      "provider": "www.bse.cn",
+      "path": "venue_identity/sources/exit_cloud.pdf",
+      "bytes": 122872,
+      "sha256": "c82c73e29c5b90229677b4211d2d4ea4e86d3e4592836efa5d33eaf00ee47f38",
+      "url": "https://www.bse.cn/disclosure/2026/2026-07-29/8a64d7d9ca1641609307b4f2aa5fecaf.pdf"
+    },
+    {
+      "id": "identity-guan_launch",
+      "provider": "www.beijing.gov.cn",
+      "path": "venue_identity/sources/guan_launch.html",
+      "bytes": 37389,
+      "sha256": "bbea9592ca332eb2138dfe1dc2770c9e550cc1578c7775d4e2c80773fe3423cf",
+      "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202111/t20211116_2537609.html"
+    },
+    {
+      "id": "identity-guan_notice",
+      "provider": "www.bse.cn",
+      "path": "venue_identity/sources/guan_notice.pdf",
+      "bytes": 123900,
+      "sha256": "75c864f8119e4bedb09ef50f7441fdcf550e18c9a919e74466bb6e3eae85ea61",
+      "url": "https://www.bse.cn/disclosure/2022/2022-04-25/1650875588_282390.pdf"
+    },
+    {
+      "id": "identity-launch",
+      "provider": "www.beijing.gov.cn",
+      "path": "venue_identity/sources/launch.html",
+      "bytes": 40266,
+      "sha256": "6603b72928618ba72aef9b9370cf358aa541b74e77335022ab5f13dcb62945d4",
+      "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202111/t20211113_2536285.html"
+    },
+    {
+      "id": "identity-oct_rule",
+      "provider": "www.cicc.com",
+      "path": "venue_identity/sources/oct_rule.pdf",
+      "bytes": 120635,
+      "sha256": "5b03e1da5d497e47b72af73ff76f9ce36639fdafbe40f0a82ecd279917da236e",
+      "url": "https://www.cicc.com/upload/file/2025/09/26/2dec5330-27d4-4872-900a-06fad0125d41.pdf"
+    },
+    {
+      "id": "identity-pilot_rule",
+      "provider": "www.xcsc.com",
+      "path": "venue_identity/sources/pilot_rule.pdf",
+      "bytes": 263381,
+      "sha256": "bd77a200917f31ba67e3177b16d95cfc9bf23857048a4a57317c98345d78aab4",
+      "url": "https://www.xcsc.com/ueditor/jsp/upload/file/20250430/1746000474707069215.pdf"
+    },
+    {
+      "id": "identity-pilot_six",
+      "provider": "www.cicc.com",
+      "path": "venue_identity/sources/pilot_six.pdf",
+      "bytes": 147117,
+      "sha256": "a27ce4f947ed01b7bb61526b4d46e1b8d24d40f3ea59649b9a0b1f56cf273fca",
+      "url": "https://www.cicc.com/upload/file/2025/04/28/6e63719f-a785-4fd9-be2a-b6c8860a97e5.pdf"
+    },
+    {
+      "id": "identity-transfer_guan",
+      "provider": "www.citics.com",
+      "path": "venue_identity/sources/transfer_guan.html",
+      "bytes": 50559,
+      "sha256": "a3cd33acc011eac97c8525751197505bcd24b71eda4dc90aaa4da28e9d952af9",
+      "url": "https://www.citics.com/newsite/tzgg/ywgg/202204/t20220427_1166980.html"
+    },
+    {
+      "id": "identity-transfer_han",
+      "provider": "www.bse.cn",
+      "path": "venue_identity/sources/transfer_han.pdf",
+      "bytes": 115841,
+      "sha256": "03c8e87d0b97ab7f7b309712ca9bbe89255d4180c5e3d4a93325f1b591d31a7f",
+      "url": "https://www.bse.cn/disclosure/2022/2022-07-22/1658483683_879987.pdf"
+    },
+    {
+      "id": "identity-transfer_tai",
+      "provider": "www.bse.cn",
+      "path": "venue_identity/sources/transfer_tai.pdf",
+      "bytes": 184511,
+      "sha256": "8802c2cbb6a0255048cde3151f16cce6225ae8c0ebcf01389f96daa8498cca80",
+      "url": "https://www.bse.cn/disclosure/2022/2022-07-15/1657874128_515467.pdf"
+    },
+    {
+      "id": "terminal-swan_merger",
+      "provider": "static.cninfo.com.cn",
+      "path": "terminal_events/evidence/swan_merger.pdf",
+      "bytes": 946038,
+      "sha256": "d439d28fd27ecece5b014e8e282f04dab7af0c1d72fa3e70b22662fee6c2d911",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-06-19/1206364891.PDF"
+    },
+    {
+      "id": "terminal-swan_fraction",
+      "provider": "static.cninfo.com.cn",
+      "path": "terminal_events/evidence/swan_fraction.pdf",
+      "bytes": 307502,
+      "sha256": "c228e4027bd9a79037e424483aeb3afd0a7034a5a511c01f82cd822db13ec340",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-06-04/1206325281.PDF"
+    },
+    {
+      "id": "terminal-hangtong_election",
+      "provider": "pdf.dfcfw.com",
+      "path": "terminal_events/evidence/hangtong_election.pdf",
+      "bytes": 312770,
+      "sha256": "3534cad4280b418206666fcbf9e1ff8f2522ee27674a1438c20297d9d42812c3",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202102071459821910_1.pdf"
+    },
+    {
+      "id": "terminal-hangtong_clearing",
+      "provider": "pdf.dfcfw.com",
+      "path": "terminal_events/evidence/hangtong_clearing.pdf",
+      "bytes": 274538,
+      "sha256": "65e40f2dae3ba4bd03e56cb8de455e7bdebceb6ffc95c45d581f6f3e1e60d02d",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202102241464891292_1.pdf"
+    },
+    {
+      "id": "terminal-guangdao_transfer",
+      "provider": "pdf.dfcfw.com",
+      "path": "terminal_events/evidence/guangdao_transfer.pdf",
+      "bytes": 1060461,
+      "sha256": "17511e0f2cab42432f14ff4509e301b57fbf2789ef9c81e33a537493e694900a",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202602091819833315_1.pdf"
+    },
+    {
+      "id": "exit-600607.SH",
+      "provider": "上海实业医药投资股份有限公司",
+      "path": "market_snapshot/exit_notices/600607.SH.pdf",
+      "bytes": 69216,
+      "sha256": "283da693f693460c69c4b755d8d772b0457fa7d6c01954892149fa1ead81b9a6",
+      "url": "https://qxb-pdf-osscache.qixin.com/AnBaseinfo/c840de2b6a94d4d0d8aa9315728ecca0.pdf"
+    },
+    {
+      "id": "exit-600102.SH",
+      "provider": "莱芜钢铁股份有限公司",
+      "path": "market_snapshot/exit_notices/600102.SH.pdf",
+      "bytes": 89933,
+      "sha256": "1fa0a2f86bbcd29e3c4cf41e651eeb8f5759ecb2ca5e82d6d7074611a0789fc5",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN201203030004999229_1.pdf"
+    },
+    {
+      "id": "derived-sh_sz_audit_panel",
+      "provider": "Private build",
+      "path": "data/sh_sz_audit_panel.parquet",
+      "bytes": 513522119,
+      "sha256": "a981be51f941290b2b60c5632dc14983d3bc0c9aa66a9cede3fb5b9e349f39e2",
+      "restore": "Obtain the original private build or verify against a local rebuild."
+    },
+    {
+      "id": "derived-open_bounds",
+      "provider": "Private build",
+      "path": "limit_evidence/private/open_bounds.parquet",
+      "bytes": 94656728,
+      "sha256": "8f08d08a897e99a6c797a41f43105e21650c50bfa4f58af03f60fa33b326edb0",
+      "restore": "Obtain the original private build or verify against a local rebuild."
+    },
+    {
+      "id": "derived-gap_quotes",
+      "provider": "Private build",
+      "path": "limit_evidence/gap_quotes.csv",
+      "bytes": 1316,
+      "sha256": "939077bd375b979d15aff4d095fe512161af01d4fc4b67274b8ae0d4f796b20e",
+      "restore": "Obtain the original private build or verify against a local rebuild."
+    },
+    {
+      "id": "derived-aliases",
+      "provider": "Private build",
+      "path": "limit_evidence/aliases.csv",
+      "bytes": 343,
+      "sha256": "52f263e45d030c3cfac2ff5c5b15742d4d172a3b18fcf53ee88ea1a28b0a1875",
+      "restore": "Obtain the original private build or verify against a local rebuild."
+    },
+    {
+      "id": "derived-execution",
+      "provider": "Private build",
+      "path": "data/execution_panel.parquet",
+      "bytes": 541473071,
+      "sha256": "25a1bf03376a0ec5028e05a63628ebfe6b4b010918d5652e71d86e623f677e75",
+      "restore": "Verify against the private market_snapshot build."
+    }
+  ]
+}

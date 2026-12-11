@@ -1,0 +1,9 @@
+strategy,scenario,status,detail,rebalances,nav,net_return,max_drawdown,end_cash_yuan,end_open_value_yuan,total_cost_yuan,mean_daily_one_way_turnover,orders,blocked
+equal_weight,fixed_cost,unresolved,missing held security or suspension status: 2010-02-12 600607.SH,,,,,,,,,,
+equal_weight,no_fees,unresolved,missing held security or suspension status: 2010-02-12 600607.SH,,,,,,,,,,
+reversal,fixed_cost,complete,,35.0,1.1323494836210337,0.13234948362103371,-0.3701616260218884,1.2011014405288734e-09,1132349.4836210324,37212.75839913054,0.04221106878516813,10669.0,305.0
+reversal,no_fees,complete,,35.0,1.169630712617784,0.16963071261778406,-0.36509846566210447,6.30961949354969e-11,1169630.712617784,0.0,0.04227809892265027,10674.0,297.0
+low_vol,fixed_cost,unresolved,missing held security or suspension status: 2012-02-28 600102.SH,,,,,,,,,,
+low_vol,no_fees,unresolved,missing held security or suspension status: 2012-02-28 600102.SH,,,,,,,,,,
+amihud,fixed_cost,complete,,35.0,1.3476483994913244,0.3476483994913244,-0.3064766703729431,0.0,1347648.3994913243,23524.50305423162,0.02372861811805114,8368.0,338.0
+amihud,no_fees,complete,,35.0,1.3726449806067051,0.37264498060670515,-0.3020841632850043,1.4642864698544145e-10,1372644.980606705,0.0,0.023779084790014678,8363.0,332.0

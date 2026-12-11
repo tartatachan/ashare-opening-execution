@@ -1,0 +1,19 @@
+# Data sources and redistribution
+
+The project's MIT license covers the original software and the generator for the synthetic A-share example. The 50 fictional instruments in the offline demo can be regenerated and shared under the same license. The historical figures in the research reports come from separate empirical runs. The public edition contains selected aggregate statistics and author-drawn figures. Original market feeds, row-level price panels, security masters, copied notices and vendor packages stay in the private research workspace.
+
+## A-share study
+
+| Input | What the source states | What a reader receives |
+|---|---|---|
+| Shanghai/Shenzhen bars, corporate actions and calendar | The `FREE_DATA_v0` publisher identifies BaoStock as its main source, with other inputs including Tencent and AKShare. It specifies study and research use. [Release repository](https://github.com/noblechang/a-share-data) | Pinned DuckDB asset URL, byte count and checksum. Acquire the file directly for permitted research use. |
+| BaoStock API responses | The maintainer describes free access and gives a client example. A redistribution grant for these market records was not established. [BaoStock client](https://pypi.org/project/baostock/) | Original API query, vintage and checksum for each frozen CSV. A fresh query can return a later revision. |
+| Seven converted daily-price shards | The uploader labels the dataset MIT and describes a change of data source. Its card does not document a chain of rights for relicensing all underlying exchange quotes. [Publisher's dataset card](https://huggingface.co/datasets/ellendan/a-share-prices) | The conversion commit, seven original object URLs and their SHA-256 hashes. |
+| RiceQuant opening bounds and suspension evidence | The RQAlpha documentation describes monthly daily bundles for backtesting. The software license governs the software. Permission to mirror the bundle or extract was not established. [RQAlpha data instructions](https://rqalpha.readthedocs.io/zh-cn/latest/intro/install.html) | Pinned December 2026 bundle URL and fingerprints for the archive and the three extracted members used here. |
+| Money Tree spot checks | The provider documents CSV/API access, with different access rules for open resources and frequent requests. No permission to rehost the price rows was identified in those instructions. [Provider documentation](https://money-tree.eyunzhu.com/) | Referenced snapshot URLs and hashes. A provider can change the file or require authenticated access. |
+| Venue identifiers, historical rules and corporate-action evidence | Beijing Stock Exchange disclosures and issuer notices document specific events. Some historical copies in the private audit were retrieved from brokerage, government, CNInfo, Eastmoney or Qixin hosts. Public availability does not establish a common redistribution license. [Beijing government launch notice](https://www.beijing.gov.cn/fuwu/lqfw/gggs/202111/t20211113_2536285.html) · [Issuer filing on CNInfo](https://static.cninfo.com.cn/finalpage/2019-06-19/1206364891.PDF) | Per-document URL and digest, preserving each retrieval host. Failed source requests are excluded from the asset inventory. |
+| Aligned trading panels and bounds | These private builds retain stock-by-day market information from several of the above sources. | Byte counts and digests for comparing a local build. No stock-level extract accompanies the release. |
+
+Tushare Pro was considered as an alternative source of limit prices. It supplies no data in this release. The installed copy of h5py is an environment dependency. Install it from its package distribution for private bundle processing. [Tushare limit-price API](https://tushare.pro/document/2?doc_id=183) · [h5py](https://pypi.org/project/h5py/)
+
+[Source identifiers, file hashes and acquisition notes](provenance/README.md)
